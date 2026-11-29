@@ -1,0 +1,19 @@
+{
+  "platform": "python",
+  "environment": "development",
+  "release": "1.0.0",
+  "exception": {
+    "type": "KeyError",
+    "value": "'urun_id'",
+    "stacktrace": [
+      {
+        "filename": "stok/views.py",
+        "function": "stok_listesi",
+        "lineno": 42,
+        "in_app": true,
+        "context_line": "    urun = veri['urun_id']"
+      }
+    ]
+  },
+  "tags": { "modul": "stok" }
+}
